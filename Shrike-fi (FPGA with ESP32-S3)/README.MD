@@ -77,10 +77,10 @@ Names are schematic labels.
 ![Schematic](Schematic.png)
  
 ### Top copper
-![Top copper](Top copper.png)
+![Top copper](Top%20copper.png)
  
 ### Bottom copper
-![Bottom copper](Bottom copper.png)
+![Bottom copper](Bottom%20copper.png)
  
 
  
