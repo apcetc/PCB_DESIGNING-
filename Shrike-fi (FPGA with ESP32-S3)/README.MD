@@ -80,7 +80,7 @@ Names are schematic labels.
 ![Top copper](images/pcb_top.png)
  
 ### Bottom copper
-![Bottom copper](images/pcb_bottom.png)
+![Bottom copper](Shrike-fi (FPGA with ESP32-S3)/Bottom copper.png)
  
 
  
