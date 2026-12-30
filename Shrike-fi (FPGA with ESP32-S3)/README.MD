@@ -33,9 +33,9 @@ Built as part of the Vicharak Fellowship.
  
 ## Pinout
  
-Names are schematic labels. Check them against your board’s silkscreen.
+Names are schematic labels. 
  
-**J13 (sensors):** pins 1–8 → `ESP_IO0`–`ESP_IO7`, pin 9 → +5 V, pin 10 → GND.
+**J13 (sensors):** pins 1–8 → `ESP_IO1`–`ESP_IO14`, pin 9 → +5 V, pin 10 → GND.
  
 | Pin | J9 (driver in) | J11 (ESP32) | J10 (FPGA) |
 |---|---|---|---|
@@ -62,16 +62,6 @@ Names are schematic labels. Check them against your board’s silkscreen.
  
 **FPGA sensing (C, D):** eight channels need the ShrikeFi PMOD pins (FPGA GPIO8–15), which may need soldering. This PCB does not route them. Level-shift every signal to 3.3 V.
  
-## Before you power or order
- 
-- [ ] **Outline:** a line resembling an `Edge.Cuts` segment runs inward from the left corner. Run DRC and remove it.
-- [ ] **Voltage:** J13 supplies 5 V and ShrikeFi pins are 3.3 V only. Add dividers or buffers on sensor outputs.
-- [ ] **Boot pin:** `GPIO0` is a strapping pin. A sensor holding it low at reset enters download mode.
-- [ ] **Analog:** ADC1 is GPIO1–10, so at most 7 header pins here can use it. ADC2 (e.g. IO14) conflicts with Wi-Fi.
-- [ ] **Labels:** verify `ESP_IO29`; GPIO29 is normally used by flash on the ESP32-S3.
-- [ ] **Buck:** set the LM2596S to 5.0 V *before* fitting the ShrikeFi.
-- [ ] **Battery:** 13.5 V maximum for the TB6612FNG; no fuse or reverse-polarity protection.
-- [ ] **USB:** keep SW1 off while USB is connected until backfeed is ruled out.
  
 ## Getting started
  
@@ -93,15 +83,5 @@ Names are schematic labels. Check them against your board’s silkscreen.
 ### Bottom copper
 ![Bottom copper](images/pcb_bottom.png)
  
-## Roadmap (Rev 1.1)
- 
-- Level shifting on sensor inputs
-- Move the sensor channel off GPIO0
-- Route an FPGA sensor header
-- Add chassis and motor mounting holes
-- Add fuse and reverse-polarity protection
- 
-## Results
- 
-Not measured yet. Planned comparison per mode: lap time, line losses, peak deviation and loop period, over at least five runs.
+
  
