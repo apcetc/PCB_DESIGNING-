@@ -2,8 +2,6 @@
  
 A two-layer KiCad carrier board for building a line follower robot (LFR) on the Vicharak **ShrikeFi** (ESP32-S3 + Renesas SLG47910 ForgeFPGA). Jumper wires select which chip senses and which chip drives, so the approaches can be compared on the same hardware.
  
-Built as part of the Vicharak Fellowship.
- 
  
 ![3D view](3D%20view.png)
  
