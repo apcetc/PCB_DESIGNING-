@@ -4,7 +4,6 @@ A two-layer KiCad carrier board for building a line follower robot (LFR) on the 
  
 Built as part of the Vicharak Fellowship.
  
-> **Status: Rev 1.** Read [Before you power or order](#before-you-power-or-order) first.
  
 ![3D view](images/pcb_3d.png)
  
