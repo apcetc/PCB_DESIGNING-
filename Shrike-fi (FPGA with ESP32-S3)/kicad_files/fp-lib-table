@@ -1,6 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "ShrikeFi") (type "KiCad") (uri "C:/Users/annes/Downloads/ShrikeFi_KiCad/ShrikeFi_KiCad/ShrikeFi.pretty") (options "") (descr ""))
-	(lib (name "TB6612FNG") (type "KiCad") (uri "C:/Users/annes/Downloads/TB6612FNG_KiCad_Module/TB6612FNG_KiCad_Module/TB6612FNG.pretty") (options "") (descr ""))
-	(lib (name "LM2596S_Module") (type "KiCad") (uri "C:/Users/annes/Downloads/LM2596S_Footprint_from_STEP/LM2596S_Module.pretty") (options "") (descr ""))
-)
