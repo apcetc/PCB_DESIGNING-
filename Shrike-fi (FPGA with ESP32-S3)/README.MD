@@ -5,7 +5,7 @@ A two-layer KiCad carrier board for building a line follower robot (LFR) on the 
 Built as part of the Vicharak Fellowship.
  
  
-![3D view](images/pcb_3d.png)
+![3D view](3D%20view.png)
  
 ## Features
  
@@ -74,13 +74,13 @@ Names are schematic labels.
 ## Design files
  
 ### Schematic
-![Schematic](images/schematic.png)
+![Schematic](Schematic.png)
  
 ### Top copper
-![Top copper](images/pcb_top.png)
+![Top copper](Top copper.png)
  
 ### Bottom copper
-![Bottom copper](Shrike-fi (FPGA with ESP32-S3)/Bottom copper.png)
+![Bottom copper](Bottom copper.png)
  
 
  
